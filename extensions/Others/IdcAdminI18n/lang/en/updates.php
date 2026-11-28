@@ -1,0 +1,2 @@
+<?php
+return ['warning'=>'Warning:','beta'=>'You are using a beta version of the application. This can cause problems','latest_commit'=>'Latest commit:','your_commit'=>'Your commit:','latest_version'=>'Latest version:','your_version'=>'Your version:','see'=>'See','how'=>'on how to update','web_updater'=>'OR try the web updater (This is a beta feature, use at your own risk)','current'=>'You are up to date!'];

@@ -1,0 +1,22 @@
+<?php
+return [
+    'brand_light' => '淺色模式 Logo',
+    'brand_dark' => '深色模式 Logo',
+    'brand_mobile' => '手機端 Logo',
+    'brand_favicon' => '網站圖示',
+    'upload_help' => '支援 SVG、PNG、JPG、WebP，最大 2 MB；清空後沿用站點品牌或主題預設圖片。SVG 僅允許靜態圖形。',
+    'logo_width' => '導航 Logo 寬度（畫素）',
+    'mobile_width' => '手機 Logo 寬度（畫素）',
+    'footer_width' => '頁尾 Logo 寬度（畫素）',
+    'auth_width' => '登入頁 Logo 寬度（畫素）',
+    'preset' => '配色預設',
+    'preset_help' => '預設優先於下方顏色欄位；選擇“自定義”後使用已儲存的淺色、深色配色。',
+    'classic' => '綠色經典',
+    'business' => '藍色商務',
+    'tech' => '深色科技',
+    'custom' => '自定義配色',
+    'radius' => '按鈕和卡片圓角（畫素）',
+    'reset' => '恢復主題品牌與配色預設值',
+    'reset_help' => '僅重置本主題品牌覆蓋、尺寸與配色預設；保留上傳檔案及站點通用設定。',
+    'unsafe_svg' => '請使用不含指令碼、樣式、外部引用和嵌入內容的靜態 SVG。',
+];

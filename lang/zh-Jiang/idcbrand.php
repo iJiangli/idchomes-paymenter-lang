@@ -1,0 +1,22 @@
+<?php
+return [
+    'brand_light' => '浅色模式 Logo',
+    'brand_dark' => '深色模式 Logo',
+    'brand_mobile' => '手机端 Logo',
+    'brand_favicon' => '网站图标',
+    'upload_help' => '支持 SVG、PNG、JPG、WebP，最大 2 MB；清空后沿用站点品牌或主题默认图片。SVG 仅允许静态图形。',
+    'logo_width' => '导航 Logo 宽度（像素）',
+    'mobile_width' => '手机 Logo 宽度（像素）',
+    'footer_width' => '页脚 Logo 宽度（像素）',
+    'auth_width' => '登录页 Logo 宽度（像素）',
+    'preset' => '配色预设',
+    'preset_help' => '预设优先于下方颜色字段；选择“自定义”后使用已保存的浅色、深色配色。',
+    'classic' => '绿色经典',
+    'business' => '蓝色商务',
+    'tech' => '深色科技',
+    'custom' => '自定义配色',
+    'radius' => '按钮和卡片圆角（像素）',
+    'reset' => '恢复主题品牌与配色默认值',
+    'reset_help' => '仅重置本主题品牌覆盖、尺寸与配色预设；保留上传文件及站点通用设置。',
+    'unsafe_svg' => '请使用不含脚本、样式、外部引用和嵌入内容的静态 SVG。',
+];

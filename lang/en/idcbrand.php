@@ -1,0 +1,22 @@
+<?php
+return [
+    'brand_light' => 'Light logo',
+    'brand_dark' => 'Dark logo',
+    'brand_mobile' => 'Mobile logo',
+    'brand_favicon' => 'Site icon',
+    'upload_help' => 'SVG, PNG, JPG or WebP; maximum 2 MB. Clear to inherit the site brand or built-in image. SVG must contain only static shapes.',
+    'logo_width' => 'Navigation logo width (px)',
+    'mobile_width' => 'Mobile logo width (px)',
+    'footer_width' => 'Footer logo width (px)',
+    'auth_width' => 'Login logo width (px)',
+    'preset' => 'Color preset',
+    'preset_help' => 'Presets override the color fields below. Choose Custom to use your saved light and dark colors.',
+    'classic' => 'Classic green',
+    'business' => 'Business blue',
+    'tech' => 'Technology violet',
+    'custom' => 'Custom colors',
+    'radius' => 'Button and card radius (px)',
+    'reset' => 'Restore theme branding defaults',
+    'reset_help' => 'Reset only this theme’s brand overrides, dimensions and color preset. Uploaded files and site-wide settings are preserved.',
+    'unsafe_svg' => 'Use a static SVG without scripts, styles, external references or embedded content.',
+];

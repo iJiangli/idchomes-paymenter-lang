@@ -1,0 +1,20 @@
+[
+  {
+    "vendor_path": "vendor/filament/filament/resources/views/components/header/index.blade.php",
+    "original_sha256": "ec7f0c580d51002dbcacbeae88c765fcca303792387ebd0564282c4d66243b78",
+    "override": "views/vendor/filament-panels/components/header/index.blade.php",
+    "change": "Display expression only; identifiers and collapse state unchanged"
+  },
+  {
+    "vendor_path": "vendor/filament/filament/resources/views/components/sidebar/group.blade.php",
+    "original_sha256": "d5605acfb1c8ee0d15b7d15eef96ca28726630b647aea115173d83e0c978765b",
+    "override": "views/vendor/filament-panels/components/sidebar/group.blade.php",
+    "change": "Display expression only; identifiers and collapse state unchanged"
+  },
+  {
+    "vendor_path": "vendor/filament/filament/resources/views/components/layout/base.blade.php",
+    "original_sha256": "ce1f794078a89985173cd1290feea861783a782d7698b76d16372bc58c6a0762",
+    "override": "views/vendor/filament-panels/components/layout/base.blade.php",
+    "change": "Translate the page title only; preserve brand name"
+  }
+]
