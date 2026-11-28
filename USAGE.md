@@ -1,4 +1,4 @@
-# IDC.HOMES 汉化包 · Paymenter 1.5.9
+﻿# IDC.HOMES 汉化包 · Paymenter 1.5.9
 
 Paymenter 的中英简繁四套语言文件 + 一个后台汉化扩展。**不含主题**——纯语言层，可以和任何主题搭配。
 
@@ -65,7 +65,7 @@ python3 install.py --root /opt/1panel/www/sites/paymenter/index
 输出形如：
 
 ```
-PREVIEW: 128 files to write of 128 packaged
+PREVIEW: 126 files to write of 126 packaged
   lang/zh/account.php
   extensions/Others/IdcAdminI18n/IdcAdminI18n.php
   ...
@@ -216,7 +216,7 @@ python3 restore.py --root /opt/1panel/www/sites/paymenter/index \
 
 - `zh`（简体）是从官方繁体经 OpenCC 转换 + 人工润色，不是原生简体翻译；个别业务术语（尤其 IDC 行业词）建议按自己习惯再校一遍。
 - 后台汉化覆盖率不完整：Paymenter 后台大量文案本身是英文硬编码在代码里，不走翻译器，这部分装什么都没用。
-- 扩展覆盖的 3 个 Filament blade 基于 Filament 4 当前版本。升级 Paymenter / Filament 后需要重新核对，包里有 `extensions/Others/IdcAdminI18n/tests/check-upstream.php` 可以做只读检查：
+- 扩展覆盖 3 个 Filament 视图（`header/index`、`sidebar/group`、`layout/base`）加 1 个后台更新页，基于 Filament 4 当前版本。升级 Paymenter / Filament 后需要重新核对，包里有 `extensions/Others/IdcAdminI18n/tests/check-upstream.php` 可以做只读检查：
 
   ```bash
   php extensions/Others/IdcAdminI18n/tests/check-upstream.php /path/to/paymenter
